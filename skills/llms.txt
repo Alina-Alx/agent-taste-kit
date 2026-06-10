@@ -1,0 +1,10 @@
+premium-frontend: Build polished, non-generic landing pages, portfolios, marketing sites, and web UI with concrete design and implementation checks.
+redesign-audit: Improve an existing project through scan, diagnosis, and careful fixes while preserving behavior, routes, assets, and brand intent.
+image-to-code: For visual frontend tasks, create or request references first, analyze them deeply, then implement faithful code.
+visual-reference-web: Generate image references only for website sections, one horizontal composition per section with clear readable UI.
+visual-reference-mobile: Generate image references only for mobile app screens and flows using native platform conventions.
+brand-system: Create premium identity board references with strategy, logo logic, palette, typography, mockups, and applications.
+full-output: Prevent placeholders, omissions, abbreviated files, and incomplete deliverables in coding or documentation tasks.
+minimalist-interface: Create restrained, editorial, near-monochrome interfaces with precise type, spacing, and low motion.
+brutalist-interface: Create raw Swiss, industrial, or terminal-style interfaces with strict grids, harsh typography, and one accent color.
+design-system-md: Generate a precise DESIGN.md file with values, components, motion, accessibility, and anti-patterns for a project.
